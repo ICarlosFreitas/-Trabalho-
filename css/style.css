@@ -1,0 +1,242 @@
+    * {
+        margin: 0;
+        padding: 0;
+    }
+
+    .cabecalho {
+        background-color: rgba(10, 163, 125, 0.425);
+        margin: 0 auto;
+        font-size: 50px;
+        font-family: fantasy;
+        display: flex;
+        justify-content: center;
+
+    }
+
+    .cabecalho img {
+        width: 50px;
+    }
+
+    .cadRemedio {
+        background-color: rgba(14, 219, 116, 0.384);
+        text-align: center;
+        border-radius: 10px;
+        height: 170px;
+        width: 800px;
+        margin: auto;
+
+    }
+
+    .txt_remedio {
+        font-size: 30px;
+        font-family: fantasy;
+        margin-top: 10px;
+        padding-top: 20px;
+    }
+
+    .container_blocos {
+        width: 80%;
+        margin: 0 auto;
+        overflow: hidden;
+        align-items: center;
+        display: flex;
+        justify-content: space-between;
+        border-radius: 10px;
+        height: 100px;
+
+    }
+
+    .blocos {
+        width: 200px;
+        height: 50px;
+        background-color: rgba(53, 145, 107, 0.733);
+        margin: 5px;
+        border-radius: 10px;
+        text-align: center;
+        color: rgb(0, 0, 0);
+        font-family: fantasy;
+        font-size: 17px;
+
+
+
+        transition: transform 0.3s ease;
+
+    }
+
+    .cadMedicamento {
+        background-color: rgba(14, 219, 116, 0.384);
+        text-align: center;
+        border-radius: 10px;
+        height: 200px;
+        width: 800px;
+        margin: 0 auto;
+        margin-top: 10px;
+    }
+
+    .container_blocos1 {
+        width: 80%;
+        margin: 0 auto;
+        overflow: hidden;
+        align-items: center;
+        display: flex;
+        justify-content: space-between;
+        border-radius: 10px;
+        height: 120px;
+    }
+
+    .txt_medicamentos {
+        font-size: 30px;
+        font-family: fantasy;
+        margin-top: 1px;
+        padding-top: 80px;
+
+    }
+
+    .blocos1 {
+
+        width: 250px;
+        height: 40px;
+        background-color: rgba(53, 145, 107, 0.733);
+        border-radius: 30px;
+        text-align: center;
+        color: rgb(0, 0, 0);
+        padding: 20px;
+        font-family: fantasy;
+        font-size: 17px;
+
+
+
+
+        transition: transform 0.3s ease;
+
+    }
+
+    .textomedicamento {
+        color: rgba(0, 0, 0, 0.212);
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
+
+    .cadDosagem {
+        background-color: rgba(14, 219, 116, 0.384);
+        text-align: center;
+        border-radius: 10px;
+        height: 200px;
+        width: 800px;
+        margin: 0 auto;
+        margin-top: 10px;
+    }
+
+    .container_blocos2 {
+        width: 95%;
+        margin: 0 auto;
+        overflow: hidden;
+        align-items: center;
+        display: flex;
+        justify-content: space-between;
+        border-radius: 10px;
+        height: 120px;
+    }
+
+    .txt_dosagem {
+        font-size: 30px;
+        font-family: fantasy;
+        margin-top: 1px;
+        padding-top: 20px;
+
+    }
+
+    .blocos2 {
+
+        width: 350px;
+        height: 60px;
+        background-color: rgba(53, 145, 107, 0.733);
+        border-radius: 30px;
+        text-align: center;
+        color: rgb(0, 0, 0);
+        padding: 8px;
+        font-family: fantasy;
+        font-size: 17px;
+
+    }
+
+    .campo2 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+        height: 100%;
+        margin: 0 auto;
+    }
+
+    .botao-calcular {
+        margin: 0 auto;
+        margin-top: 10px;
+        background-color: rgba(53, 145, 107, 0.733);
+        color: #030101;
+        border: none;
+        border-radius: 40px;
+        font-family: fantasy;
+        font-size: 20px;
+        padding: 20px 60px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .botao-calcular:hover {
+        background-color: #1c7c7e;
+        box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+    }
+
+   .card-resultado {
+    display: flex;
+    align-items: center;
+    background-color: #f2fcf5;
+    border: 1px solid #e5f6eb;
+    border-radius: 8px;
+    padding: 20px 25px;
+    max-width: 600px;
+    font-family: fantasy;
+    margin: 0 auto;
+    margin-top: 10px;
+  }
+  .icone-sucesso, .icone-calendario {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+    overflow: hidden; 
+  }
+  .icone-sucesso { background-color: #34a853; }
+  .icone-calendario { background-color: #dcf5e3; }
+
+  .img-icone-resultado {
+    width: 24px; 
+    height: auto;
+  }
+  .conteudo-resultado {
+    flex-grow: 1;
+    padding: 0 20px;
+  }
+
+  .label-resultado {
+    display: block;
+    color: #2e8b57;
+    font-family: fantasy;
+    font-size: 14px;
+    margin-bottom: 5px;
+  }
+
+  .titulo-resultado {
+    color: #333;
+    font-family: fantasy;
+    font-size: 22px;
+  }
+
+  .destaque-verde {
+    color: #2e8b57;
+  }
+  

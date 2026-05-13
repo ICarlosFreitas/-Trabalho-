@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <header>
+        <div class="cabecalho">
+            <img src="img/icons8-pill-96.png" alt="">
+            Calculo de Dosagem Diaria
+        </div>
+    </header>
+
+    <main>
+        <div class="cadRemedio">
+            <div class="txt_remedio">
+                <p></p>
+                Informações Basicas
+            </div>
+            <div class="container_blocos">
+                <div class="blocos">
+                    <form action="#" method="POST" class="form-contato">
+                        <div class="campo">
+                            <label for="nome">Nome Do Usuario</label>
+                            <input id="nome" type="text"   placeholder="Usuario" required>
+                        </div>
+                </div>
+                <div class="blocos">
+                    <label for="nome">E-mail</label>
+                    <input type="text" name="" id="email" placeholder="Exemplo@email.com" required>
+                </div>
+                <div class="blocos">
+                    <label for="data">Data da Receita</label>
+                    <input type="date" id="data" name="data" required>
+                </div>
+            </div>
+        </div>
+        <div class="cadMedicamento">
+            <div class="txt_remedio">
+                <p></p>
+                Informações do Medicamento
+            </div>
+            <div class="container_blocos1">
+                <div class="blocos1">
+                    <form action="#" method="POST" class="form-contato">
+                        <div class="campo">
+                            <label for="nome">Nome Do Medicamento</label>
+                            <input type="text" name="" id="remedio" placeholder="Nome do Medicamento" required>
+                        </div>
+                </div>
+                <div class="blocos1">
+                    <div class="campo">
+                        <input type="checkbox" checked>
+                        <label for="nome">Selecionar Medicamento Padrão</label>
+                        <div class="textomedicamento">
+                            <p>usar medicamento pré-definido</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="cadDosagem">
+            <div class="txt_dosagem">
+                <p></p>
+                Dosagem
+            </div>
+            <div class="container_blocos2">
+                <div class="blocos2">
+                    <form action="#" method="POST" class="form-contato">
+                        <div class="campo2">
+                            <label><input type="radio" name="dose" value="250mg" >250mg</label>
+                            <label><input type="radio" name="dose" value="500mg" >500mg</label>
+                            <label><input type="radio" name="dose" value="750mg" >750mg</label>
+                        </div>
+                </div>
+                <div class="blocos2">
+                    <div class="seletor-quantidade">
+                        <label for="doses">Quantidade de doses por dia</label>
+                        <div class="grupo-input">
+                            <button type="button" class="btn-controle" onclick="alterarValor(-1)">−</button>
+                            <input type="number" id="qtn" min="0" max="120" placeholder="0" value="">
+                            <button type="button" class="btn-controle" onclick="alterarValor(1)">+</button>
+                        </div>
+                        <span class="texto-ajuda">Número de vezes que você tomará por dia</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div>
+            <button class="botao-calcular">
+                <i class="fas fa-calculator icon-calculadora"></i>
+                Calcular dosagem diária
+            </button>
+        </div>
+    </main>
+
+    <footer>
+        <div class="card-resultado">
+
+            <div class="icone-sucesso">
+                <img src="img/verifica.png" alt="Ícone de sucesso" class="img-icone-resultado">
+            </div>
+            <div class="conteudo-resultado">
+                <span class="label-resultado">Resultado</span>
+                <h3 class="titulo-resultado">Você tomará <span class="destaque-verde">1.000 mg</span> por dia</h3>
+                <p class="texto-detalhes">Baseado em 500 mg por dose, 2 vezes ao dia.</p>
+            </div>
+            <div class="icone-calendario">
+                <img src="img/calendario.png" alt="Ícone de calendário" class="img-icone-resultado">
+            </div>
+
+        </div>
+    </footer>
+
+<script src="js/app.js"></script>
+<script src="js/logic.js"></script>
+
+</body>
+
+</html>
